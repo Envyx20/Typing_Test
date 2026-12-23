@@ -1,2 +1,9 @@
-# Typing_Test
-A Typing Test is an online tool that measures your typing speed and accuracy. Users type words or sentences within a selected time limit and receive results showing their Words Per Minute (WPM), accuracy, and mistakes. It helps improve typing skills, speed, and confidence through fun and interactive challenges.
+# TYPE RUSH
+
+1. Unzip this folder.
+2. In VS Code choose File > Open Folder and select `type-rush`.
+3. Double-click `index.html` to run it in your browser, or right-click it in VS Code and choose "Open with Live Server" (needs the Live Server extension).
+
+- `index.html`: page structure
+- `style.css`: design, dark and light themes
+- `script.js`: typing test, timer, statistics, Local Storage

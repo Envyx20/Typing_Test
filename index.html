@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TYPE RUSH</title>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div class="logo">⚡ TYPE <b>RUSH</b></div>
+ <nav class="row">
+  <button data-view="home">Home</button><button data-view="test">Test</button><button data-view="stats">Statistics</button>
+  <button id="soundBtn"></button><button id="themeBtn"></button>
+ </nav>
+</header>
+
+<main id="home" class="hero">
+ <h1>TYPE RUSH</h1>
+ <p>Beat the clock. Beat your best.</p>
+ <button class="go" id="startHome">Start Test</button>
+ <div class="grid" id="bests"></div>
+</main>
+
+<main id="test" hidden>
+ <div class="row set" id="levels"></div>
+ <div class="row set" id="times"></div>
+ <div id="customBox" hidden>
+  <textarea id="custom" placeholder="Paste or type your own practice text here"></textarea>
+  <button id="useCustom" class="set">Use this text</button> <span id="msg" class="hint" role="status"></span>
+ </div>
+ <div class="row hud"><span id="clock"></span><span id="live"></span></div>
+ <div class="stage">
+  <div id="text" aria-label="Text to type"></div>
+  <textarea id="input" aria-label="Typing input" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+  <div id="cover"></div>
+ </div>
+ <div class="row actions"><button class="go" id="startBtn">Start</button><button id="restart">Restart</button><button id="newText">New Paragraph</button></div>
+ <p class="hint">Keyboard: Enter starts, Esc restarts, Tab (while typing) loads a new paragraph. The timer begins with your first keystroke.</p>
+ <section id="result" hidden aria-live="polite"><h2 id="resultTitle"></h2><div class="grid" id="resultGrid"></div></section>
+</main>
+
+<main id="stats" hidden>
+ <div class="grid" id="summary"></div>
+ <h2>WPM progress</h2><div id="wpmChart"></div>
+ <h2>Accuracy history</h2><div id="accChart"></div>
+ <h2>Previous results</h2><div class="scroll" id="history"></div>
+ <p class="actions"><button id="clear">Clear history</button></p>
+</main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
